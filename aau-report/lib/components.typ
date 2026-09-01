@@ -1,7 +1,7 @@
 // AAU Typst Template - Reusable Components
 
 #import "config.typ": *
-#import "@preview/hydra:0.6.2": hydra
+#import "@preview/hydra:0.6.3": hydra
 
 // Page header component
 #let page_header(meta) = context {

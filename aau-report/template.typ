@@ -6,8 +6,8 @@
  */
 
 // **** IMPORTS ****
-#import "@preview/mitex:0.2.6": *
-#import "@preview/cetz:0.4.1" // Advanced diagram creation
+#import "@preview/mitex:0.2.7": *
+#import "@preview/cetz:0.5.2" // Advanced diagram creation
 #import "@preview/codly:1.3.0": *  // Cool code blocks / listings
 
 // Import all modules

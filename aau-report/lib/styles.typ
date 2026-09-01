@@ -69,7 +69,7 @@
     )
 
     // **** CITATIONS ****
-    set cite(style: "council-of-science-editors")
+    set cite(style: "cse-citation-sequence-brackets-8th-edition")
 
     // **** QUOTATIONS ****
     set quote(block: true)
